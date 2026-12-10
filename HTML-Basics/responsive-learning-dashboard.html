@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>learning dashboard</title>
+    <style>
+        @media screen and (min-width: 768px){
+            .main{
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+
+                flex-wrap: wrap;
+                gap: 15px;
+                
+            }
+        }
+        @media screen and (min-width: 481px) and (max-width:767px){
+            .main{
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                justify-content: center;
+                align-items: center;
+            }
+        }
+        @media screen and (max-width: 480px){
+            .main{
+                display: flex;
+                flex-direction: column;
+                margin-top: 20px;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+      
+        .c1, .c2, .c3 {
+    width: 180px;
+    min-height: 100px;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 12px;
+    box-shadow: 2px 3px 8px gray;
+    transition: transform 0.3s;
+        }
+
+        .c1:hover, .c2:hover, .c3:hover {
+    transform: translateY(-5px);
+        }
+
+
+        .c1{
+            background-color:rgb(113, 208, 226);
+
+        }
+
+        .c2{
+            background-color: rgb(226, 113, 113);
+            
+        }
+
+        .c3{
+            background-color: rgb(113, 226, 113);
+        }
+
+        header {
+    text-align: center;
+    padding: 20px;
+    background-color: lightblue;
+    margin-bottom: 20px;
+        }
+
+
+    </style>       
+    
+</head>
+<body>
+    <header>
+
+    <h1>My Learning Dashboard</h1>
+    <h2>Explore what I am learning!</h2>
+
+    </header>
+
+    <div class="main">
+        <div class="c1">
+            <h3>HTML</h3>
+            <p>Desgining Web pages</p>
+        </div>
+        <div class="c2">
+            <h3>CSS</h3>
+            <p>Styling Web pages</p>
+        </div>
+        <div class="c3">
+            <h3>JavaScript</h3>
+            <p>Dynamic Web pages</p>
+        </div>
+        <div class="c1">
+            <h3>DSA</h3>
+            <p>Desgining Web pages</p>
+        </div>
+        <div class="c2">
+            <h3>IoT</h3>
+            <p>Styling Web pages</p>
+        </div>
+        <div class="c3">
+            <h3>Java</h3>
+            <p>Dynamic Web pages</p>
+        </div>
+    </div>
+</body>
+</html>
