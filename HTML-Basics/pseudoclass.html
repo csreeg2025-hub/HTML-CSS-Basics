@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudoclass</title>
+    <style>
+        h1:hover {
+            color:rgba(255, 0, 0, 0.606);
+            background-color: yellow;
+            
+        }
+        h1:active{
+            color:blue;
+            background-color: pink;
+        }
+        button:hover{
+            color:yellow;
+            background-color: pink;
+            box-shadow:5px 5px 5px rgb(161, 31, 31);
+            transform:scale(1.2);
+
+        }
+
+        button:active{
+            color:red;
+            background-color: blue;
+            transform: translate(3px);
+        }
+
+        #google:hover{
+            color:rgb(36, 106, 36);
+        }
+
+    #google:visited{
+            color:red;
+        }
+
+         #youtube:hover{
+            color:rgb(36, 106, 36);
+        }
+
+    #youtube:visited{
+            color:red;
+        }
+
+        input:focus{
+            border: 2px solid red;
+            background-color:rgb(209, 198, 39);
+            border-radius:3px ;
+            transform:scale(1.2);
+        }
+
+        div li:first-child{
+            color:red;
+
+        }
+
+        div li:last-child{
+            color:blue;
+
+        }
+
+        div li:nth-child(4){
+            color:green;
+        }
+        
+    </style>
+</head>
+<body style="background-color: lightseagreen; text-align: center;">
+    <h1>This is a heading</h1>
+    <button>Click me</button><br>
+    <br>
+
+    <a id="google"href="https://google.com">Google</a><br>
+    <br>
+        <a id="youtube"href="https://youtube.com">Youtube</a><br>
+
+        <input type="text">
+
+        <div>
+            <ul>
+            <li>
+                Hover on the heading to change its color and background color
+            </li>
+             <li>
+                Hover on the button to change its color and background color
+            </li> 
+            <li>
+                click on the button to see the active state
+            </li>
+             <li>
+                hover on the button to see the active state
+            </li>
+             <li>
+                Hover on the heading to change its color and background color
+            </li>
+            </ul>
+        </div>
+        <br><br>
+        <input type="checkbox" class="check">
+
+</body>
+</html>
